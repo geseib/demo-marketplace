@@ -1,13 +1,12 @@
-# demo-marketplace
+# seibtribemarket
 
-A tiny example Claude Code plugin marketplace, created to test the
-publish-and-install flow from scratch.
+Seib Tribe Market — a Claude Code plugin marketplace.
 
 ## Use it
 
 ```bash
-claude plugin marketplace add geseib/demo-marketplace
-claude plugin install hello-skill@demo-marketplace --scope project
+claude plugin marketplace add geseib/seibtribemarket
+claude plugin install hello-skill@seibtribemarket --scope project
 ```
 
 Contains one plugin, `hello-skill` — a minimal example skill.

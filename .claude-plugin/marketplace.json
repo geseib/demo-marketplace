@@ -1,10 +1,10 @@
 {
-  "name": "demo-marketplace",
+  "name": "seibtribemarket",
   "owner": {
     "name": "George Seib"
   },
   "metadata": {
-    "description": "A brand-new test marketplace, created from scratch to verify the publish-and-install flow.",
+    "description": "Seib Tribe Market — a Claude Code plugin marketplace.",
     "version": "1.0.0"
   },
   "plugins": [
