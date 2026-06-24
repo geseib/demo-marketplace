@@ -1,0 +1,7 @@
+{
+  "name": "hello-skill",
+  "description": "A minimal example skill that greets the user and confirms the marketplace works.",
+  "version": "1.0.0",
+  "author": { "name": "geseib" },
+  "keywords": ["demo", "example", "hello"]
+}

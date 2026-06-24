@@ -1,0 +1,21 @@
+{
+  "name": "demo-marketplace",
+  "owner": {
+    "name": "George Seib"
+  },
+  "metadata": {
+    "description": "A brand-new test marketplace, created from scratch to verify the publish-and-install flow.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hello-skill",
+      "source": "./plugins/hello-skill",
+      "description": "A minimal example skill that greets the user and confirms the marketplace works.",
+      "version": "1.0.0",
+      "author": { "name": "geseib" },
+      "category": "skill",
+      "keywords": ["demo", "example", "hello"]
+    }
+  ]
+}
